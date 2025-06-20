@@ -5,7 +5,6 @@
 ## About Me
 
 -  I'm a Jr. Software Engineer 👨🏻‍💻
--  I'm currently studying Data Science 📊
 - 📫 How to reach me **abdurrezzakekid82@gmail.com**
 
 <!-- About Me Section -->
