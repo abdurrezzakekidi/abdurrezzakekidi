@@ -6,6 +6,7 @@
 
 -  I'm a Jr. Software Engineer 👨🏻‍💻
 - 📫 How to reach me **abdurrezzakekid82@gmail.com**
+- 🔗 **Live Website:** [abdurrezzakekidi.github.io](https://abdurrezzakekidi.github.io/portfolio/)
 
 <!-- About Me Section -->
 ## Socials
